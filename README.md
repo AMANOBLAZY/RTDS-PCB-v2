@@ -2,7 +2,8 @@
 
 A 2-layer, schematic-driven automotive PCB designed in **KiCad 9** for **Piranha Racing** (Formula / eBAJA electric vehicle). This v2 revision upgrades a field-proven v1 board into a DRC-clean, production-ready hardware package with inductive transient protection, current-sized power routing, and a continuous ground plane.
 
-![RTDS v2 3D Render](docs/rtds_v2_3d.png)
+![RTDS v2 3D Render](docs/RTDS_v2.png)
+![RTDS v2 3D Render](docs/RTDS_v2-pic2.png)
 
 ## System Overview & Circuit Architecture
 The board interfaces the vehicle's low-voltage (12V) wiring harness via a **35-pin TE Connectivity AMPSEAL (`1-776231-4`)** automotive header to manage Ready-to-Drive interlocks, high-voltage contactor enabling, Tractive System Active Light (TSAL) signaling, and audible alerts:
