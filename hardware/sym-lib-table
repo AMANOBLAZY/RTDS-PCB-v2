@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "1-776231-1")(type "Legacy")(uri "${KIPRJMOD}/footprint_symbol_ TE_1-776231-4/1-776231-1.lib")(options "")(descr ""))
+)
