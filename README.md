@@ -22,7 +22,7 @@ The board interfaces the vehicle's low-voltage (12V) wiring harness via a **35-p
 | **Verification** | Manual visual check | Automated KiCad **DRC (`0` errors, `0` unconnected items)** |
 
 ## Schematic
-![RTDS v2 Schematic](docs/rtds_v2_schematic.png)
+![RTDS v2 Schematic](docs/RTDS_v2-pic3.png)
 
 ## Manufacturing Specifications
 * **Board Dimensions:** `92.18 mm × 71.03 mm` (2-layer FR-4, `1.6 mm` thickness, `1 oz / 35 µm` copper)
